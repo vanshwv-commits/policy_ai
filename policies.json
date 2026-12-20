@@ -1,0 +1,149 @@
+[
+  {
+    "policy_number": "HLT1001",
+    "customer_name": "Aarav Mehta",
+    "plan": "Health Shield Gold",
+    "status": "Active",
+    "start_date": "2024-01-15",
+    "premium_paid_till": "2027-01-14",
+    "sum_insured_inr": "₹10,00,000",
+    "phone_masked": "XXXXXX4521",
+    "demo_note": "Cancer covered, waiting period already over",
+    "clauses": [
+      {
+        "id": "4.1",
+        "title": "Hospitalisation",
+        "text": "In-patient hospitalisation expenses are covered up to the sum insured. Room rent is capped at ₹5,000 per day."
+      },
+      {
+        "id": "4.2",
+        "title": "Critical illness",
+        "text": "Cancer, heart attack and stroke are covered under this plan after a 90-day waiting period from the policy start date."
+      },
+      {
+        "id": "5.1",
+        "title": "General exclusions",
+        "text": "Cosmetic surgery, infertility treatment and dental treatment (unless caused by an accident) are not covered."
+      },
+      {
+        "id": "6.1",
+        "title": "Pre-existing diseases",
+        "text": "Pre-existing diseases are covered after a continuous waiting period of 2 years from the policy start date."
+      }
+    ]
+  },
+  {
+    "policy_number": "HLT1002",
+    "customer_name": "Priya Nair",
+    "plan": "Health Basic",
+    "status": "Active",
+    "start_date": "2023-06-01",
+    "premium_paid_till": "2027-05-31",
+    "sum_insured_inr": "₹3,00,000",
+    "phone_masked": "XXXXXX7788",
+    "demo_note": "Cancer NOT covered (basic plan)",
+    "clauses": [
+      {
+        "id": "4.1",
+        "title": "Hospitalisation",
+        "text": "In-patient hospitalisation expenses are covered up to the sum insured. Room rent is capped at ₹3,000 per day."
+      },
+      {
+        "id": "4.2",
+        "title": "Critical illness",
+        "text": "Critical illness cover (including cancer, heart attack and stroke) is NOT part of the Health Basic plan. It is available only under Gold or higher plans and can be added by upgrading at renewal."
+      },
+      {
+        "id": "5.1",
+        "title": "General exclusions",
+        "text": "Cosmetic surgery, infertility treatment and dental treatment (unless caused by an accident) are not covered."
+      }
+    ]
+  },
+  {
+    "policy_number": "HLT1003",
+    "customer_name": "Rohan Iyer",
+    "plan": "Health Shield Gold",
+    "status": "Active",
+    "start_date": "2026-11-20",
+    "premium_paid_till": "2027-11-19",
+    "sum_insured_inr": "₹10,00,000",
+    "phone_masked": "XXXXXX1190",
+    "critical_illness_eligible_from": "2027-02-18",
+    "demo_note": "Cancer covered but still inside the 90-day waiting period",
+    "clauses": [
+      {
+        "id": "4.1",
+        "title": "Hospitalisation",
+        "text": "In-patient hospitalisation expenses are covered up to the sum insured from day 1. Room rent is capped at ₹5,000 per day."
+      },
+      {
+        "id": "4.2",
+        "title": "Critical illness",
+        "text": "Cancer, heart attack and stroke are covered under this plan only after a 90-day waiting period from the policy start date. Claims for these illnesses made during the waiting period are not payable."
+      },
+      {
+        "id": "5.1",
+        "title": "General exclusions",
+        "text": "Cosmetic surgery, infertility treatment and dental treatment (unless caused by an accident) are not covered."
+      }
+    ]
+  },
+  {
+    "policy_number": "HLT1004",
+    "customer_name": "Sneha Kulkarni",
+    "plan": "Health Shield Gold",
+    "status": "Lapsed",
+    "start_date": "2022-09-30",
+    "premium_due_date": "2026-09-30",
+    "premium_paid_till": "2026-09-29",
+    "sum_insured_inr": "₹10,00,000",
+    "phone_masked": "XXXXXX3302",
+    "demo_note": "Policy lapsed, unpaid premium, no claims payable",
+    "clauses": [
+      {
+        "id": "4.2",
+        "title": "Critical illness",
+        "text": "Cancer, heart attack and stroke are covered under this plan after a 90-day waiting period, provided the policy is active."
+      },
+      {
+        "id": "7.1",
+        "title": "Lapsed policies",
+        "text": "If the renewal premium is not paid by the end of the 30-day grace period, the policy lapses. No claim is payable for any treatment while the policy is lapsed. A lapsed policy can be revived within 90 days after the grace period ends by paying the premium with a late fee."
+      },
+      {
+        "id": "7.2",
+        "title": "Grace period",
+        "text": "The grace period for the premium due on 2026-09-30 ended on 2026-10-30."
+      }
+    ]
+  },
+  {
+    "policy_number": "HLT1005",
+    "customer_name": "Imran Sheikh",
+    "plan": "Family Floater Plus",
+    "status": "Active",
+    "start_date": "2025-03-10",
+    "premium_paid_till": "2027-03-09",
+    "sum_insured_inr": "₹15,00,000",
+    "phone_masked": "XXXXXX9054",
+    "demo_note": "Cancer covered but with a sub-limit",
+    "clauses": [
+      {
+        "id": "4.1",
+        "title": "Hospitalisation",
+        "text": "In-patient hospitalisation expenses are covered up to the sum insured, shared across all family members. Room rent is capped at 1% of the sum insured per day (₹15,000)."
+      },
+      {
+        "id": "4.2",
+        "title": "Critical illness",
+        "text": "Cancer, heart attack and stroke are covered after a 90-day waiting period from the policy start date, subject to a sub-limit of ₹5,00,000 per policy year for all critical illness claims combined."
+      },
+      {
+        "id": "5.1",
+        "title": "General exclusions",
+        "text": "Cosmetic surgery, infertility treatment and dental treatment (unless caused by an accident) are not covered."
+      }
+    ]
+  }
+]
